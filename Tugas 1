@@ -1,0 +1,127 @@
+# Elisa Cintya Sari_Alverse
+# Tugas 1: Menyimpan dan Menampilkan Data
+# dibawah ini akan ada lima variabel untuk menyimpan informasi dari produk.
+# variabel untuk menyimpan nama produk pertama (menggunakan tipe data string)
+nama_produk_1 = "Kopi Pagi"
+
+# variabel untuk menyimpan harga dari produk pertama (menggunakan tipe data float karena ada desimal)
+harga_produk_1 = 18000.5
+
+# variabel untuk menyimpan nama produk kedua (menggunakan tipe data string)
+nama_produk_2 = "Roti Cokelat"
+
+# variabel untuk menyimpan harga dari produk kedua (menggunakan tipe data integer karena bilangan bulat)
+harga_produk_2 = 10000
+
+# variabel untuk menyimpan status ketersediaan (menggunakan tipe data boolean karena menentukan keputusan True atau False dari variabel)
+status_ketersediaan_roti = True
+
+# dibawah ini adalah perintah untuk mencetak output/keluaran/hasil yang berisi sesuai dengan variabel sebelumnya.
+
+print("Nama Produk 1:", nama_produk_1)
+print("Harga Produk 1:", harga_produk_1)
+print("Nama Produk 2:", nama_produk_2)
+print("Harga Produk 2:", harga_produk_2)
+print("Status Petersediaan Roti:", status_ketersediaan_roti)
+
+# Tugas 2: Konversi Tipe Data dan Input Pengguna
+# langkah pertama meminta input dari pengguna
+# fungsi input() digunakan untuk menampilkan pesan kepada pengguna dan menerima input yang diberikan oleh pengguna.
+# pengguna diminta untuk memasukkan jumlah pesanan kopi dan input() akan menyimpannya di variabel jumlah_kopi_str
+jumlah_kopi_str = input("Masukkan jumlah pesanan kopi: ")
+
+# meminta pengguna untuk memasukkan jumlah pesanan roti dan input() akan menyimpannya di variabel jumlah_roti_str
+jumlah_roti_str = input("Masukkan jumlah pesanan roti: ")
+
+# langkah kedua adalah memeriksa tipe data awal menggunakan fungsi type().
+# tipe data pertama dari variabel input adalah string
+print("\n    Memeriksa Tipe Data Awal\n")
+print("Tipe data awal jumlah kopi:", type(jumlah_kopi_str))
+print("Tipe data awal jumlah roti:", type(jumlah_roti_str))
+
+# langkah ketiga adalah mengubah tipe data atau melakukan konversi tipe data.
+# karena input awal adalah string, maka operasi matematika belum bisa digunakan.
+# sehingga perlu mengubah input awal menjadi integer (bilangan bulat) menggunakan fungsi int().
+# mengonversi jumlah_kopi_str menjadi integer dan menyimpannya di variabel baru
+jumlah_kopi_int = int(jumlah_kopi_str)
+
+# mengonversi jumlah_roti_str menjadi integer dan menyimpannya di variabel baru
+jumlah_roti_int = int(jumlah_roti_str)
+
+# langkah keempat adalah memeriksa kembali tipe data setelah konversi.
+print("\n    Memeriksa Tipe Data Setelah Konversi\n")
+print("Tipe data jumlah kopi setelah konversi:", type(jumlah_kopi_int))
+print("Tipe data jumlah roti setelah konversi:", type(jumlah_roti_int))
+
+#Tugas 3: Operasi pada Angka
+# variabel dari Tugas 1 (harga produk)
+harga_kopi = 18000.5
+harga_roti = 10000
+
+# variabel dari Tugas 2 (jumlah pesanan setelah dikonversi ke integer)
+jumlah_kopi_int = 2
+jumlah_roti_int = 3
+
+print("     Rincian Perhitungan Belanja \n")
+
+# langkah pertama adalah menghitung total harga kopi.
+# operasi perkalian dibutuhkan untuk mengalikan harga satuan kopi dengan jumlah pesanan kopi.
+# sehingga operator perkalian yang digunakan adalah '*'
+total_harga_kopi = harga_kopi * jumlah_kopi_int
+print("Total harga kopi:", total_harga_kopi)
+
+# langkah kedua adalah menghitung total harga roti.
+# sama seperti mementukan total harga kopi.
+total_harga_roti = harga_roti * jumlah_roti_int
+print("Total harga roti:", total_harga_roti)
+
+# langkah ketiga adlaah menghitung total harga keseluruhan lalu mencetaknya.
+# jumlahkan total harga kopi dan total harga roti.
+# operator penjumlahan yang digunakan adalah '+'
+total_belanja = total_harga_kopi + total_harga_roti
+print("Total belanja keseluruhan:", total_belanja)
+
+# langkah keempat adalah menghitung uang kembalian.
+# variabel baru dibuat untuk menyimpan jumlah uang yang dibayarkan.
+uang_bayar = 50000
+print("Uang yang dibayarkan:", uang_bayar)
+
+# setelah pengguna memasukan input uang yang dibayarkan.
+# maka input tersebut akan dikurangi dengan total belanja.
+# operator pengurangan yang digunakan adalah '-'
+kembalian = uang_bayar - total_belanja
+print("Kembalian:", kembalian)
+
+# Tugas 4: Operasi pada String
+# variabel dari tugas3.
+nama_kopi = "Kopi Pagi"
+total_harga_kopi = 36001.0 # hasil perhitungan dari Tugas 3 (18000.5 * 2)
+
+# langkah pertama adalah membuat variabel input nama pelanggan.
+# menggunakan fungsi input() untuk meminta input nama pelanggan dari pengguna dan menyimpannya.
+nama_pelanggan = input("Silakan masukkan nama Anda: ")
+
+# langkah kedua adalah menggabungkan teks untuk menghasilkan output sesuai dengan yang ada di soal.
+# untuk menggabungkan beberapa string menjadi satu kalimat utuh, maka dibutuhkan operator '+'
+pesan_terima_kasih = "Terima kasih, " + nama_pelanggan + " sudah berbelanja di Coffee Shop Bahagia!"
+
+# langkah ketiga adalah membuat garis pemisah.
+# dilangkah ini akan terjadi pengulangan karakter '*' sebanyak 25 kali untuk membuat garis pemisah.
+# sehingga membutuhkan operator perkalian '*' pada string untuk mengulang string tersebut.
+garis_pemisah = "*" * 25
+
+# cetak garis pemisah di bagian atas.
+print(garis_pemisah)
+
+# langkah keempat adlaah mencetak pesan terima kasih yang sudah digabungkan.
+print(pesan_terima_kasih)
+
+# cetak garis pemisah di bagian bawah
+print(garis_pemisah)
+
+# langkah kelima adlaah mencetak pesan menggunakan formatted string.
+# formatted string adalah cara modern dan mudah untuk memasukkan nilai variabel langsung ke dalam sebuah string.
+# variabel yang ingin dimasukkan ditulis di dalam kurung kurawal {}.
+pesan_harga = f"Total harga {nama_kopi} adalah Rp{total_harga_kopi}"
+print(pesan_harga)
+
